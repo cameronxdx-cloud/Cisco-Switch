@@ -11,14 +11,12 @@
             "id": "fe431600b636cf6c",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "Switch Commands.md",
-                "mode": "source",
-                "source": false
+                "file": "Images/Pasted image 20241227155928 1.png"
               },
-              "icon": "lucide-file",
-              "title": "Switch Commands"
+              "icon": "lucide-image",
+              "title": "Pasted image 20241227155928 1"
             }
           }
         ]
@@ -170,5 +168,9 @@
     }
   },
   "active": "fe431600b636cf6c",
-  "lastOpenFiles": []
+  "lastOpenFiles": [
+    "Images/Pasted image 20241227155928.png",
+    "Images/Pasted image 20241227155928 1.png",
+    "Switch Commands.md"
+  ]
 }
