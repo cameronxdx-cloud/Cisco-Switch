@@ -11,12 +11,14 @@
             "id": "fe431600b636cf6c",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "Images/Pasted image 20241227155928 1.png"
+                "file": "cisco-switch/Switch Commands.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "Pasted image 20241227155928 1"
+              "icon": "lucide-file",
+              "title": "Switch Commands"
             }
           }
         ]
@@ -167,10 +169,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "fe431600b636cf6c",
+  "active": "b87896aab913ea4d",
   "lastOpenFiles": [
-    "Images/Pasted image 20241227155928.png",
-    "Images/Pasted image 20241227155928 1.png",
-    "Switch Commands.md"
+    "cisco-switch/Images/Pasted image 20241227155928 1.png",
+    "cisco-switch/Images/Pasted image 20241227155928.png",
+    "cisco-switch/Switch Commands.md"
   ]
 }
