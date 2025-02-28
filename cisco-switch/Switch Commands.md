@@ -64,7 +64,7 @@ Trunking
 First switch (upstairs) 
 vlan 1
 
-en
+enc
 conf t
 int gi 0/1
 switchport trunk encapsulation dot1q
